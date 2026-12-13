@@ -212,10 +212,22 @@ figcaption {
 
 mark {
   position: relative;
-  background: conic-gradient(#f3c06d, #f33474, #b47ffc, #15d3ff);
 
   @supports (-webkit-text-fill-color: transparent) {
+    background: conic-gradient(#f3c06d, #f33474, #b47ffc, #15d3ff);
     background-clip: text;
     -webkit-text-fill-color: transparent;
+  }
+}
+
+.wavy {
+  display: inline-block;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='10'><path d='M0 5 Q 30 0, 60 5 T 120 5' stroke='%23b5a5a5' fill='transparent' stroke-width='2' stroke-linecap='round'/></svg>");
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  background-size: auto 8px;
+
+  @media (prefers-color-scheme: dark) {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='10'><path d='M0 5 Q 30 0, 60 5 T 120 5' stroke='%23706060' fill='transparent' stroke-width='2' stroke-linecap='round'/></svg>");
   }
 }
