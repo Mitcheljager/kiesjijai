@@ -7,6 +7,7 @@
   --primary-color: light-dark(#be2cc9, #00ffff);
   --text-color: light-dark(#665555, #ccbbbb);
   --text-color-alternative: light-dark(#756565, #908080);
+  --text-color-emphasis: light-dark(#000, #fff);
 
   --gutter: clamp(1.5rem, 7vw, 5rem);
 }
@@ -207,4 +208,14 @@ figcaption {
   font-size: 0.8em;
   text-align: center;
   font-style: italic;
+}
+
+mark {
+  position: relative;
+  background: conic-gradient(#f3c06d, #f33474, #b47ffc, #15d3ff);
+
+  @supports (-webkit-text-fill-color: transparent) {
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
 }

@@ -3,18 +3,18 @@ layout: default
 title: "Samen Tegen AI - Informatie omtrend de gevolgen van AI"
 ---
 
-# Samen tegen AI
+# Wist je dat <mark>AI</mark>...
 
-- Wist je dat AI erg slecht is voor het milieau?
-- Wist je dat AI gebruikt word in oorlog?
-- Wist je dat AI ook kinder porno maakt?
-- Wist je dat AI gemaakt is van gestolen werk?
-- Wist je dat AI veel duurder is dan het lijkt?
-- Wist je dat AI liegt en bedriegd?
-- Wist je dat AI discrimeert?
-- Wist je dat AI bevooroordeeld is?
-- Wist je dat AI gebruikt word tegen privacy?
-- Wist je dat AI gebruikt word voor fascisme?
+- Wist je dat <mark>AI</mark> erg slecht is voor _het milieau_?
+- Wist je dat <mark>AI</mark> gebruikt word in _oorlog_?
+- Wist je dat <mark>AI</mark> ook _kinder porno_ maakt?
+- Wist je dat <mark>AI</mark> gemaakt is van _gestolen werk_?
+- Wist je dat <mark>AI</mark> veel _duurder_ is dan het lijkt?
+- Wist je dat <mark>AI</mark> _liegt_ en _bedriegd_?
+- Wist je dat <mark>AI</mark> _discrimeert_?
+- Wist je dat <mark>AI</mark> _bevooroordeeld_ is?
+- Wist je dat <mark>AI</mark> gebruikt word _tegen privacy_?
+- Wist je dat <mark>AI</mark> gebruikt word _voor fascisme_?
 
 AI lijkt maar iets magisch, een nieuwe technologie die uit het niets opgedoken is en zich ineens overal in verwerkt. Hoe werkt het, wat betekend het, en wat zijn nou eigenlijk de gevolgen, maakt het wat uit, en wat kunnen we er aan doen? Dat zijn aantal van de vragen die we gaan proberen te verduidelijken met deze pagina.
 
