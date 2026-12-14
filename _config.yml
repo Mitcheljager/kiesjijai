@@ -1,6 +1,6 @@
-url: "https://samentegenai.nl/" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://kiesjijai.nl/" # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: "" # the subpath of your site, e.g. /blog
-title: "Samen Tegen AI" # the name of your site, e.g. ACME Corp.
+title: "Kies jij AI?" # the name of your site, e.g. ACME Corp.
 permalink: pretty
 
 plugins:
