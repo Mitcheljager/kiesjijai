@@ -100,12 +100,6 @@ strong {
   font-weight: 800;
 }
 
-hr {
-  height: 0;
-  margin: var(--gutter) 0;
-  border: 1px dashed currentColor;
-}
-
 p {
   margin: 1.5rem 0;
 }
@@ -220,14 +214,27 @@ mark {
   }
 }
 
-.wavy {
+hr {
+  height: 0.5rem;
+  width: 100%;
+  margin: var(--gutter) 0;
+  border: 0;
+}
+
+u {
+  text-decoration: none;
+}
+
+hr,
+u {
   display: inline-block;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='10'><path d='M0 5 Q 30 0, 60 5 T 120 5' stroke='%23b5a5a5' fill='transparent' stroke-width='2' stroke-linecap='round'/></svg>");
   background-repeat: repeat-x;
   background-position: 0 100%;
-  background-size: auto 8px;
+  background-size: auto 0.5rem;
 
   @media (prefers-color-scheme: dark) {
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='10'><path d='M0 5 Q 30 0, 60 5 T 120 5' stroke='%23706060' fill='transparent' stroke-width='2' stroke-linecap='round'/></svg>");
   }
 }
+

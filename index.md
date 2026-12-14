@@ -5,17 +5,18 @@ title: "Samen Tegen AI - Informatie omtrend de gevolgen van AI"
 
 # Wist je dat <mark>AI</mark>...
 
-- Wist je dat <mark>AI</mark> erg slecht is voor <em class="wavy">het milieu</em>?
-- Wist je dat <mark>AI</mark> gebruikt word in <em class="wavy">oorlog</em>?
-- Wist je dat <mark>AI</mark> ook <em class="wavy">kinder porno</em> maakt?
-- Wist je dat <mark>AI</mark> gemaakt is van <em class="wavy">gestolen werk</em>?
-- Wist je dat <mark>AI</mark> veel <em class="wavy">duurder</em> is dan het lijkt?
-- Wist je dat <mark>AI</mark> <em class="wavy">liegt</em> en <em class="wavy">bedriegd</em>?
-- Wist je dat <mark>AI</mark> <em class="wavy">discrimeert</em>?
-- Wist je dat <mark>AI</mark> <em class="wavy">bevooroordeeld</em> is?
-- Wist je dat <mark>AI</mark> <em class="wavy">ongelijkheid</em> creëert?
-- Wist je dat <mark>AI</mark> gebruikt word <em class="wavy">tegen privacy</em>?
-- Wist je dat <mark>AI</mark> gebruikt word <em class="wavy">voor fascisme</em>?
+- Wist je dat <mark>AI</mark> erg slecht is voor <u>het milieu</u>?
+- Wist je dat <mark>AI</mark> gebruikt word in <u>oorlog</u>?
+- Wist je dat <mark>AI</mark> ook <u>kinder porno</u> maakt?
+- Wist je dat <mark>AI</mark> gemaakt is van <u>gestolen werk</u>?
+- Wist je dat <mark>AI</mark> veel <u>duurder</u> is dan het lijkt?
+- Wist je dat <mark>AI</mark> <u>liegt</u> en <u>bedriegd</u>?
+- Wist je dat <mark>AI</mark> <u>discrimeert</u>?
+- Wist je dat <mark>AI</mark> <u>censureert</u>?
+- Wist je dat <mark>AI</mark> <u>bevooroordeeld</u> is?
+- Wist je dat <mark>AI</mark> <u>ongelijkheid</u> creëert?
+- Wist je dat <mark>AI</mark> gebruikt word <u>tegen privacy</u>?
+- Wist je dat <mark>AI</mark> gebruikt word <u>voor fascisme</u>?
 
 AI lijkt maar iets magisch, een nieuwe technologie die uit het niets opgedoken is en zich ineens overal in verwerkt. Hoe werkt het, wat betekend het, en wat zijn nou eigenlijk de gevolgen, maakt het wat uit, en wat kunnen we er aan doen? Dat zijn aantal van de vragen die we gaan proberen te verduidelijken met deze pagina.
 
