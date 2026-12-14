@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Kies jij AI? - Informatie omtrend de gevolgen van AI"
+title: "Informatie omtrend de gevolgen van AI"
 ---
 
 # Wist je dat <mark>AI</mark>...
