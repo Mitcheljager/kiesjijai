@@ -3,20 +3,20 @@ layout: default
 title: "Informatie omtrend de gevolgen van AI"
 ---
 
-# Wist je dat <mark>AI</mark>...
+# Wist je dat <mark>Ai</mark>...
 
-- Wist je dat <mark>AI</mark> erg slecht is voor <u>het milieu</u>?
-- Wist je dat <mark>AI</mark> gebruikt word in <u>oorlog</u>?
-- Wist je dat <mark>AI</mark> ook <u>kinder porno</u> maakt?
-- Wist je dat <mark>AI</mark> gemaakt is van <u>gestolen werk</u>?
-- Wist je dat <mark>AI</mark> veel <u>duurder</u> is dan het lijkt?
-- Wist je dat <mark>AI</mark> <u>liegt</u> en <u>bedriegd</u>?
-- Wist je dat <mark>AI</mark> <u>discrimeert</u>?
-- Wist je dat <mark>AI</mark> <u>censureert</u>?
-- Wist je dat <mark>AI</mark> <u>bevooroordeeld</u> is?
-- Wist je dat <mark>AI</mark> <u>ongelijkheid</u> creëert?
-- Wist je dat <mark>AI</mark> gebruikt word <u>tegen privacy</u>?
-- Wist je dat <mark>AI</mark> gebruikt word <u>voor fascisme</u>?
+- Wist je dat <mark>Ai</mark> erg slecht is voor <u>het milieu</u>?
+- Wist je dat <mark>Ai</mark> gebruikt word in <u>oorlog</u>?
+- Wist je dat <mark>Ai</mark> ook <u>kinder porno</u> maakt?
+- Wist je dat <mark>Ai</mark> gemaakt is van <u>gestolen werk</u>?
+- Wist je dat <mark>Ai</mark> veel <u>duurder</u> is dan het lijkt?
+- Wist je dat <mark>Ai</mark> <u>liegt</u> en <u>bedriegd</u>?
+- Wist je dat <mark>Ai</mark> <u>discrimeert</u>?
+- Wist je dat <mark>Ai</mark> <u>censureert</u>?
+- Wist je dat <mark>Ai</mark> <u>bevooroordeeld</u> is?
+- Wist je dat <mark>Ai</mark> <u>ongelijkheid</u> creëert?
+- Wist je dat <mark>Ai</mark> gebruikt word <u>tegen privacy</u>?
+- Wist je dat <mark>Ai</mark> gebruikt word <u>voor fascisme</u>?
 
 AI lijkt maar iets magisch, een nieuwe technologie die uit het niets opgedoken is en zich ineens overal in verwerkt. Tijdens het schrijven van een e-mail, in zoek resultaten, posters op straat, reclames op TV, je ziet het inmiddels overal. Hoe werkt het, wat betekend het, wat zijn nou eigenlijk de gevolgen, maakt het wat uit, en wat kunnen we er aan doen? Dat zijn een aantal van de vragen die we gaan proberen te verduidelijken met deze pagina.
 
@@ -28,7 +28,19 @@ In het dagelijks leven maken wij een hoop keuzen, veel hier van zijn normaal en 
 
 De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht overweldigend is, zal over 10 of 20 jaar volkomen normaal zijn. Daarom is het belangrijk om bewust te zijn van de negatieve gevolgen zodat je een keuze kan maken. Een keuze die geinformeerd is, een keuze die invloed heeft op andere, zodat ook de volgende generatie keuzes heeft om te maken. Mocht je na het lezen dat de volgende stukken het niet eens zijn met deze boodschap dan is dat oke, want dan is dat jouw keuze.
 
-## Wat is AI eigenlijk
+## Hoe werkt AI eigenlijk
+
+Voordat we kunnen kijken naar wat voor een impact AI heeft, is het goed om neer te leggen waar we het over hebben. We zullen het relatief kort en eenvoudig houden. Hou daarbij in gedachten dat deze systemen erg complex en groot zijn en het opsommen hier van in een paar paragrafen niet een compleet beeld neer zet.
+
+AI komt in een hoop vormen en maten, wat wij nu voornamelijk kennen zijn "LLMs" (wat staat voor Large Language Models) en "Gen AI" (ook wel Generative AI). Dit zijn systemen die door middel van een groot aantal berekeningen patronen herkennen en zo het meest waarschijnlijke antwoord terug geven. Denk bijvoorbeeld aan wanneer je op je telefoon een bericht stuurt en er woorden voorgesteld worden die je kan gebruiken. Op jouw telefoon is dit niet AI en is het alleen gebaseerd op het vorige woord, maar met LLMs word het antwoord gebaseerd op zo veel mogelijk text. De vraag die jij stelde, een speciale set aan instructies, of volledige gesprekken. Deze tekst word opgesplits in "tokens", waarbij elk token een betekenis heeft in een woord. Zo kan het woord "Supermarkt" bestaan uit 2 tokens (Super markt), "Alsjeblieft" uit 4 tokens (Als jeb lie ft), en "Computer" uit 1, afhankelijk van het AI model dat word gebruikt. De grootste models kunnen al gauw met 1 miljoen van deze tokens overweg, dat is meer dan een volledig boek! Het berekenen van een antwoord kan je vaak zien wanneer je een vraag stelt aan AI, je ziet de zin stukje bij beetje tevoorschijn komen. Dit komt omdat de AI voor elk token de volledige text weer af gaat om het volgende token te berekenen.
+
+Om te berekenen welke tokens het meest waarschijnlijk zijn, is er een hoop trainingsdata nodig. Hoe meer data, hoe meer voorbeelden het systeem heeft om te vergelijken. Een zin kan nou eenmaal op een hoop verschillende opgebouwd worden, in meerdere talen, en met oneindig veel onderwerpen om het over te hebben. De systemen achter de AI halen de data van verschillende bronnen. Denk hierbij aan websites, boeken, documenten, maar ook openbare gesprekken. Hoe meer data hoe beter, dus ze proberen het overal waar mogelijk vandaan te halen.
+
+Een aantal bekende AI systemen die hier gebruik van maken zijn chatbots zoals ChatGPT (OpenAI), Claude (Anthropic), Grok (xAI), Gemini (Google), en DeepSeek (High-Flyer), maar er zijn er nog veel meer. Elk model heeft zijn eigen manier van trainen en berekenen van het resultaat, zo zijn verschillende models geschikt voor verschillende doeleindes.
+
+Het opslaan van data en berekenen van het resultaat vergt ontzettend veel rekenkracht van computer, dit gebeurd allemaal in gigantische data centers waar honderden of duizenden servers staat die dit verwerken. Wanneer je dus een vraag stelt aan een chat bot gebeurd dit niet op jouw computer, maar op een server ver weg.
+
+Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Vaak wel honderden, duizenden, of zelfs miljoenen verschillende iteraties, waarmee het programma met iedere iteratie iets te verbeteerd. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar AI models maken hier wel gebruik van. Door het resultaat van AI te beoordelen kan het zichzelf verbeteren.
 
 ---
 
