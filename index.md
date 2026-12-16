@@ -28,6 +28,8 @@ In het dagelijks leven maken wij een hoop keuzen, veel hier van zijn normaal en 
 
 De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht overweldigend is, zal over 10 of 20 jaar volkomen normaal zijn. Daarom is het belangrijk om bewust te zijn van de negatieve gevolgen zodat je een keuze kan maken. Een keuze die geinformeerd is, een keuze die invloed heeft op andere, zodat ook de volgende generatie keuzes heeft om te maken. Mocht je na het lezen dat de volgende stukken het niet eens zijn met deze boodschap dan is dat oke, want dan is dat jouw keuze.
 
+---
+
 ## Hoe werkt AI eigenlijk
 
 Voordat we kunnen kijken naar wat voor een impact AI heeft, is het goed om neer te leggen waar we het over hebben. We zullen het relatief kort en eenvoudig houden. Hou daarbij in gedachten dat deze systemen erg complex en groot zijn en het opsommen hier van in een paar paragrafen niet een compleet beeld neer zet.
@@ -42,7 +44,19 @@ Het opslaan van data en berekenen van het resultaat vergt ontzettend veel rekenk
 
 Wat AI zo goed maakt in bepaalde taken is dat het in een korte tijd door een enorm aantal mogelijke oplossingen kan gaan en deze met elkaar te vergelijken voor de beste uitkomst. Hier kan het weer verder op door gaan om zo steeds dichterbij het beste resultaat te komen. Hier door is het uitermate geschikt voor taken met veel repetities, testbare resultaten, en/of taken die enorm veel tijd zouden kosten met traditionele manieren. Waar een standaard programma input en meetbare resultaten nodig heeft, kan AI zelf de gaten invullen om te bepalen of een uitkomst overeen komt met wat er gevraagd word.
 
-Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Het programma gaat honderden, duizenden, of zelfs miljoenen verschillende iteraties af, waarmee het met iedere iteratie iets te verbeteerd. Afhankelijk van de taak word de score beoordeeld door mensen of door een ander programma. "Los deze taak zo snel mogelijk op" kan makkelijk gemeten worden, maar "Schrijf een meesleepend boek" niet. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar AI models maken hier wel gebruik van. Door het resultaat van AI te beoordelen kan het zichzelf verbeteren.
+### Agents
+
+In de complexe systemen word er vaak gebruik gemaakt van meerdere verschillende AI systemen, ook wel "Agents" genoemd. Elke agent krijgt zijn eigen set aan instructies, en zelfs verschillende model die elk beter en doelgericht zijn in specifieke taken. Zo kan er bijvoorbeeld een AI zijn die data opsomt, een andere AI die controleert of de data klopt en realistisch is, een AI die de data verwerkt tot een formaat dat makkelijk gelezen kan worden door mensen, en nog een AI die de andere AIs overziet. Uiterraard kan het zijn dat meerdere agents dezelfde taak krijgen maar vanuit een andere hoek tot een oplossing proberen te komen. Elke agent staat los van elkaar en weet niet af van de andere agents. Zo kan het systeem werken zonder limitaties van een specifiek model en worden mogelijke fouten van de ene Agent gevangen door een ander.
+
+Stel je bijvoorbeeld voor dat je afbeelding wilt genereren van een leeuw in de savannah. Jij geeft de opdracht aan jouw agents. De eerste agent vertaald de opdracht om de details zo goed mogelijk neer te zetten. De volgende agent genereerd de afbeelding. Een andere agent bekijkt de afbeelding om te evalueren wat er afgebeeld staat, zonder dat het weet dat het eindresultaat zou moeten zijn. Dit antwoord word doorgegeven aan een volgende agent die controleert of het overeen komt met de opdracht. Zo niet, dan geeft de agent het door en word er een volgende iteratie gemaakt. Dit gaat door tot het eindresultaat is bereikt. Hoe minder elke agent van elkaar weet hoe beter, zo voorkom je dat ze elkaar beinvloeden.
+
+### Machine learning
+
+Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Het programma gaat honderden, duizenden, of zelfs miljoenen verschillende iteraties af, waarmee het met iedere iteratie iets te verbeteerd. Afhankelijk van de taak word de score beoordeeld door mensen of door een ander programma. "Los deze taak zo snel mogelijk op" kan makkelijk gemeten worden, maar "Schrijf een meesleepend boek" niet. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar de models maken hier wel gebruik van. Door resultaten te beoordelen kan het zichzelf stukje bij beetje verbeteren.
+
+---
+
+## AI is fantastisch, in theorie
 
 ---
 
