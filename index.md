@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Informatie omtrend de gevolgen van AI"
+title: "Informatie omtrent de gevolgen van AI"
 ---
 
 # Kies jij <mark>Ai</mark>?
 
 - Wist je dat <mark>Ai</mark> erg slecht is voor <u>het milieu</u>?
 - Wist je dat <mark>Ai</mark> gebruikt word in <u>oorlog</u>?
-- Wist je dat <mark>Ai</mark> ook <u>kinder porno</u> maakt?
+- Wist je dat <mark>Ai</mark> ook <u>kinderporno</u> maakt?
 - Wist je dat <mark>Ai</mark> gemaakt is van <u>gestolen werk</u>?
 - Wist je dat <mark>Ai</mark> veel <u>duurder</u> is dan het lijkt?
-- Wist je dat <mark>Ai</mark> <u>liegt</u> en <u>bedriegd</u>?
-- Wist je dat <mark>Ai</mark> <u>discrimeert</u>?
+- Wist je dat <mark>Ai</mark> <u>liegt</u> en <u>bedriegt</u>?
+- Wist je dat <mark>Ai</mark> <u>discrimineert</u>?
 - Wist je dat <mark>Ai</mark> <u>censureert</u>?
 - Wist je dat <mark>Ai</mark> <u>bevooroordeeld</u> is?
 - Wist je dat <mark>Ai</mark> <u>ongelijkheid</u> creëert?
@@ -26,7 +26,7 @@ Alleen naar de negatieven aspecten van AI kijken is oneerlijk. AI heeft zonder t
 
 In het dagelijks leven maken wij een hoop keuzen, veel hier van zijn normaal en vanzelfsprekend. We kiezen er voor om vlees te eten ondanks te weten dat de dieren een erg slecht bestaan hebben. We kiezen er voor om t-shirts te kopen ondanks te weten dat ze gemaakt zijn door iemand met een onbegrijpelijke uurloon. We kiezen ervoor om een nieuwe telefoon te kopen ondanks te weten dat in de fabrieken vaak kinderen werken. We kiezen er voor om chocolade te eten ondanks te weten hier vaak slavernij bij van pas komt. We kiezen er voor om 5 minuten langer te douchen ondanks te weten dat het veel water kost. We kiezen er voor om de auto te nemen ondanks te weten dat het niet zo best is voor het milieu. Bij deze keuzes denken we vaak niet eens na. Iedereen doet het, soms kan geen kwaad, en we zijn er mee opgegroeid. Je bent de uitschieter als je er anders over denk. Het gebruik van AI gaat dezelfde richting op, maar de negatieve kant is nog moeilijk te bevatten.
 
-De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht overweldigend is, zal over 10 of 20 jaar volkomen normaal zijn. Daarom is het belangrijk om bewust te zijn van de negatieve gevolgen zodat je een keuze kan maken. Een keuze die geinformeerd is, een keuze die invloed heeft op andere, zodat ook de volgende generatie keuzes heeft om te maken. Mocht je na het lezen dat de volgende stukken het niet eens zijn met deze boodschap dan is dat oke, want dan is dat jouw keuze.
+De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht overweldigend is, zal over 10 of 20 jaar volkomen normaal zijn. Daarom is het belangrijk om bewust te zijn van de negatieve gevolgen zodat je een keuze kan maken. Een keuze die geïnformeerd is, een keuze die invloed heeft op andere, zodat ook de volgende generatie keuzes heeft om te maken. Mocht je na het lezen dat de volgende stukken het niet eens zijn met deze boodschap dan is dat oké, want dan is dat jouw keuze.
 
 ---
 
@@ -34,7 +34,7 @@ De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht
 
 Voordat we kunnen kijken naar wat voor een impact AI heeft, is het goed om neer te leggen waar we het over hebben. We zullen het relatief kort en eenvoudig houden. Hou daarbij in gedachten dat deze systemen erg complex en groot zijn en het opsommen hier van in een paar paragrafen niet een compleet beeld neer zet.
 
-AI komt in een hoop vormen en maten, wat wij nu voornamelijk kennen zijn "LLMs" (wat staat voor Large Language Models) en "Gen AI" (ook wel Generative AI). Dit zijn systemen die door middel van een groot aantal berekeningen patronen herkennen en zo het meest waarschijnlijke antwoord terug geven. Denk bijvoorbeeld aan wanneer je op je telefoon een bericht stuurt en er woorden voorgesteld worden die je kan gebruiken. Op jouw telefoon is dit niet AI en is het alleen gebaseerd op het vorige woord, maar met LLMs word het antwoord gebaseerd op zo veel mogelijk text. De vraag die jij stelde, een speciale set aan instructies, of volledige gesprekken. Deze tekst word opgesplits in "tokens", waarbij elk token een betekenis heeft in een woord. Zo kan het woord "Supermarkt" bestaan uit 2 tokens (Super markt), "Alsjeblieft" uit 4 tokens (Als jeb lie ft), en "Computer" uit 1, afhankelijk van het AI model dat word gebruikt. De grootste models kunnen al gauw met 1 miljoen van deze tokens overweg, dat is meer dan een volledig boek! Het berekenen van een antwoord kan je vaak zien wanneer je een vraag stelt aan AI, je ziet de zin stukje bij beetje tevoorschijn komen. Dit komt omdat de AI voor elk token de volledige text weer af gaat om het volgende token te berekenen.
+AI komt in een hoop vormen en maten, wat wij nu voornamelijk kennen zijn "LLMs" (wat staat voor Large Language Models) en "Gen AI" (ook wel Generative AI). Dit zijn systemen die door middel van een groot aantal berekeningen patronen herkennen en zo het meest waarschijnlijke antwoord terug geven. Denk bijvoorbeeld aan wanneer je op je telefoon een bericht stuurt en er woorden voorgesteld worden die je kan gebruiken. Op jouw telefoon is dit niet AI en is het alleen gebaseerd op het vorige woord, maar met LLMs word het antwoord gebaseerd op zo veel mogelijk tekst. De vraag die jij stelde, een speciale set aan instructies, of volledige gesprekken. Deze tekst word opgesplitst in "tokens", waarbij elk token een betekenis heeft in een woord. Zo kan het woord "Supermarkt" bestaan uit 2 tokens (Super markt), "Alsjeblieft" uit 4 tokens (Als jeb lie ft), en "Computer" uit 1, afhankelijk van het AI model dat word gebruikt. De grootste models kunnen al gauw met 1 miljoen van deze tokens overweg, dat is meer dan een volledig boek! Het berekenen van een antwoord kan je vaak zien wanneer je een vraag stelt aan AI, je ziet de zin stukje bij beetje tevoorschijn komen. Dit komt omdat de AI voor elk token de volledige tekst weer af gaat om het volgende token te berekenen.
 
 Om te berekenen welke tokens het meest waarschijnlijk zijn, is er een hoop trainingsdata nodig. Hoe meer data, hoe meer voorbeelden het systeem heeft om te vergelijken. Een zin kan nou eenmaal op een hoop verschillende opgebouwd worden, in meerdere talen, en met oneindig veel onderwerpen om het over te hebben. De systemen achter de AI halen de data van verschillende bronnen. Denk hierbij aan websites, boeken, documenten, maar ook openbare gesprekken. Hoe meer data hoe beter, dus ze proberen het overal waar mogelijk vandaan te halen.
 
@@ -46,13 +46,13 @@ Wat AI zo goed maakt in bepaalde taken is dat het in een korte tijd door een eno
 
 ### Agents
 
-In de complexe systemen word er vaak gebruik gemaakt van meerdere verschillende AI systemen, ook wel "Agents" genoemd. Elke agent krijgt zijn eigen set aan instructies, en zelfs verschillende model die elk beter en doelgericht zijn in specifieke taken. Zo kan er bijvoorbeeld een AI zijn die data opsomt, een andere AI die controleert of de data klopt en realistisch is, een AI die de data verwerkt tot een formaat dat makkelijk gelezen kan worden door mensen, en nog een AI die de andere AIs overziet. Uiterraard kan het zijn dat meerdere agents dezelfde taak krijgen maar vanuit een andere hoek tot een oplossing proberen te komen. Elke agent staat los van elkaar en weet niet af van de andere agents. Zo kan het systeem werken zonder limitaties van een specifiek model en worden mogelijke fouten van de ene Agent gevangen door een ander.
+In de complexe systemen word er vaak gebruik gemaakt van meerdere verschillende AI systemen, ook wel "Agents" genoemd. Elke agent krijgt zijn eigen set aan instructies, en zelfs verschillende model die elk beter en doelgericht zijn in specifieke taken. Zo kan er bijvoorbeeld een AI zijn die data opsomt, een andere AI die controleert of de data klopt en realistisch is, een AI die de data verwerkt tot een formaat dat makkelijk gelezen kan worden door mensen, en nog een AI die de andere Ais overziet. Uiteraard kan het zijn dat meerdere agents dezelfde taak krijgen maar vanuit een andere hoek tot een oplossing proberen te komen. Elke agent staat los van elkaar en weet niet af van de andere agents. Zo kan het systeem werken zonder limitaties van een specifiek model en worden mogelijke fouten van de ene Agent gevangen door een ander.
 
-Stel je bijvoorbeeld voor dat je afbeelding wilt genereren van een leeuw in de savannah. Jij geeft de opdracht aan jouw agents. De eerste agent vertaald de opdracht om de details zo goed mogelijk neer te zetten. De volgende agent genereerd de afbeelding. Een andere agent bekijkt de afbeelding om te evalueren wat er afgebeeld staat, zonder dat het weet dat het eindresultaat zou moeten zijn. Dit antwoord word doorgegeven aan een volgende agent die controleert of het overeen komt met de opdracht. Zo niet, dan geeft de agent het door en word er een volgende iteratie gemaakt. Dit gaat door tot het eindresultaat is bereikt. Hoe minder elke agent van elkaar weet hoe beter, zo voorkom je dat ze elkaar beinvloeden.
+Stel je bijvoorbeeld voor dat je afbeelding wilt genereren van een leeuw in de Savannah. Jij geeft de opdracht aan jouw agents. De eerste agent vertaald de opdracht om de details zo goed mogelijk neer te zetten. De volgende agent genereert de afbeelding. Een andere agent bekijkt de afbeelding om te evalueren wat er afgebeeld staat, zonder dat het weet dat het eindresultaat zou moeten zijn. Dit antwoord word doorgegeven aan een volgende agent die controleert of het overeen komt met de opdracht. Zo niet, dan geeft de agent het door en word er een volgende iteratie gemaakt. Dit gaat door tot het eindresultaat is bereikt. Hoe minder elke agent van elkaar weet hoe beter, zo voorkom je dat ze elkaar beïnvloeden.
 
-### Machine learning
+### Machine Learning
 
-Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Het programma gaat honderden, duizenden, of zelfs miljoenen verschillende iteraties af, waarmee het met iedere iteratie iets te verbeteerd. Afhankelijk van de taak word de score beoordeeld door mensen of door een ander programma. "Los deze taak zo snel mogelijk op" kan makkelijk gemeten worden, maar "Schrijf een meesleepend boek" niet. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar de models maken hier wel gebruik van. Door resultaten te beoordelen kan het zichzelf stukje bij beetje verbeteren.
+Een andere term die vaak voorbij komt is "Machine Learning". Dit is een proces waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeert verschillende oplossingen om een hogere score te halen. Het programma gaat honderden, duizenden, of zelfs miljoenen verschillende iteraties af, waarmee het met iedere iteratie iets te verbeteerd. Afhankelijk van de taak word de score beoordeeld door mensen of door een ander programma. "Los deze taak zo snel mogelijk op" kan makkelijk gemeten worden, maar "Schrijf een meeslepend boek" niet. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar de models maken hier wel gebruik van. Door resultaten te beoordelen kan het zichzelf stukje bij beetje verbeteren.
 
 ---
 
@@ -60,6 +60,6 @@ Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process 
 
 ---
 
-Met al deze punten in gedachten, kies jij AI? Dat is uiterraard een oneerlijke vraag, want in het echte leven is het allemaal niet zo eenzijdig. We worden gevraagd om elke dag om een hoop te geven, om een hoop keuzes te maken. Het milieu gaat achteruit, boodschappen worden duurder, oorlogen maken opties ingewikkelder, en nu word je ook gevraagd om over AI na te gaan denken. Je hoeft de keuze niet nu te maken, en je hoeft niet altijd dezelfde keuze te maken. De volgende keer dat je een e-mail moet schrijven, de volgende keer dat een flier in elkaar gezet moet worden, of de volgende keer dat je je afvraagd wie die ene acteur ook al weer is, denk bewust na over het gebruik van AI, en maak de keuze.
+Met al deze punten in gedachten, kies jij AI? Dat is uiteraard een oneerlijke vraag, want in het echte leven is het allemaal niet zo eenzijdig. We worden gevraagd om elke dag om een hoop te geven, om een hoop keuzes te maken. Het milieu gaat achteruit, boodschappen worden duurder, oorlogen maken opties ingewikkelder, en nu word je ook gevraagd om over AI na te gaan denken. Je hoeft de keuze niet nu te maken, en je hoeft niet altijd dezelfde keuze te maken. De volgende keer dat je een e-mail moet schrijven, de volgende keer dat een flier in elkaar gezet moet worden, of de volgende keer dat je je afvraagt wie die ene acteur ook al weer is, denk bewust na over het gebruik van AI, en maak de keuze.
 
 AI is niet altijd makkelijk te herkennen, maar als je het opmerkt, kies er eventueel ook om om anderen te informeren wat voor een gevolgen hun keuzes hebben.
