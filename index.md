@@ -3,7 +3,7 @@ layout: default
 title: "Informatie omtrend de gevolgen van AI"
 ---
 
-# Wist je dat <mark>Ai</mark>...
+# Kies jij <mark>Ai</mark>?
 
 - Wist je dat <mark>Ai</mark> erg slecht is voor <u>het milieu</u>?
 - Wist je dat <mark>Ai</mark> gebruikt word in <u>oorlog</u>?
@@ -38,9 +38,9 @@ Om te berekenen welke tokens het meest waarschijnlijk zijn, is er een hoop train
 
 Een aantal bekende AI systemen die hier gebruik van maken zijn chatbots zoals ChatGPT (OpenAI), Claude (Anthropic), Grok (xAI), Gemini (Google), en DeepSeek (High-Flyer), maar er zijn er nog veel meer. Elk model heeft zijn eigen manier van trainen en berekenen van het resultaat, zo zijn verschillende models geschikt voor verschillende doeleindes.
 
-Het opslaan van data en berekenen van het resultaat vergt ontzettend veel rekenkracht van computer, dit gebeurd allemaal in gigantische data centers waar honderden of duizenden servers staat die dit verwerken. Wanneer je dus een vraag stelt aan een chat bot gebeurd dit niet op jouw computer, maar op een server ver weg.
+Het opslaan van data en berekenen van het resultaat vergt ontzettend veel rekenkracht van computer, dit gebeurd allemaal in gigantische data centers waar honderden of duizenden servers staan die dit verwerken. Wanneer je dus een vraag stelt aan een chat bot gebeurd dit niet op jouw computer, maar op een server ver weg. Het is ook mogelijk om kleinere AI models op jouw eigen computer uit te voeren. Dit zijn minder complexe en langzamere varianten, vaak met een gerichter doel.
 
-Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Vaak wel honderden, duizenden, of zelfs miljoenen verschillende iteraties, waarmee het programma met iedere iteratie iets te verbeteerd. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar AI models maken hier wel gebruik van. Door het resultaat van AI te beoordelen kan het zichzelf verbeteren.
+Een andere term die vaak voorbij komt is "Machine Learning". Dit is een process waarbij een computer programma een score krijgt voor een bepaalde taak die het uitvoert. Het programma probeerd verschillende oplossingen om een hogere score te halen. Het programma gaat honderden, duizenden, of zelfs miljoenen verschillende iteraties af, waarmee het met iedere iteratie iets te verbeteerd. Afhankelijk van de taak word de score beoordeeld door mensen of door een ander programma. "Los deze taak zo snel mogelijk op" kan makkelijk gemeten worden, maar "Schrijf een meesleepend boek" niet. Machine Learning word vaak onder dezelfde AI verzamelnaam genoemd, maar dit is niet correct. Dit proces zelf is niet AI, maar AI models maken hier wel gebruik van. Door het resultaat van AI te beoordelen kan het zichzelf verbeteren.
 
 ---
 
