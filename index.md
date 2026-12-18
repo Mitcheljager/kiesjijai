@@ -97,13 +97,17 @@ Het genereren van tekst is lastiger te berekenen omdat het erg afhangt van het v
 
 De energie moet uiterraard ook ergens vandaan komen en de huidige elektrische netwerken kunnen dit niet zo maar aan. Data centers bouwen vaak hun eigen energie centrales puur voor hun eigen gebruik. Door de haast waarmee deze data centers gebouwd moeten worden is er niet altijd tijd om te wachten op de bouw van zonnepanelen, windturbines, of andere groene energie bronnen. In plaats daarvan maken ze gebruik van fossiele brandstoffen. Mocht er wel tijd zijn, dan zijn niet-groen bronnen vaak nog steeds voordelig. Beperkte ruimte en hoge (Amerikaanse) tarieven op groene energie maken fossiele brandstoffen nog steeds aantrekkelijker.
 
-De data centers worden met grote maten gebouwd en brengen een hoop onlast met zich mee. Er worden grote stukken natuur platgelegd om ruimte te maken. De bouw er van gebruik veel beton (wat veel CO2 uitstoot). Eenmaal op gang produceren sommige zo veel hitte dat de temperatuur in de omgeving meetbaar omhoog schiet, zelfs meerdere kilometers verderop. De hitte die geproduceert word moet natuurlijk afgekoeld worden wat door middel van water systemen gebeurd. Schattingen zeggen dat grote data centers zo'n 19 miljoen liter water per dag gebruiken, maar de exacte nummers zijn lastig te achterhalen.
+De data centers worden met grote maten gebouwd en brengen een hoop onlast met zich mee. Er worden grote stukken natuur platgelegd om ruimte te maken. De bouw er van gebruik veel beton (wat veel CO2 uitstoot). Eenmaal op gang produceren sommige zo veel hitte dat de temperatuur in de omgeving meetbaar omhoog schiet, zelfs meerdere kilometers verderop. De hitte die geproduceert word moet natuurlijk afgekoeld worden wat door middel van water systemen gebeurd. Schattingen zeggen dat grote data centers zo'n 19 miljoen liter water per dag gebruiken, maar de exacte nummers zijn lastig te achterhalen. Ook worden data centers worden soms gebouwd in gebieden waar al aan water schaarste heerst, waardoor prijs en kwaliteit van het water voor omwonende sterk kan veranderen.
 
 Data centers worden vaak naast bestaande steden gebouwd. Dit is grotendeels om gebruik te kunnen maken van al bestaande faciliteiten zoals energie centrales, noordvoorzieningen, wateraanlevering, maar ook voor redenen rondom belasting en politiek bestuur. Helaas produceren data centers niet alleen hitte, maar ook onzettend veel lawaai waar zowel omwonende en dieren veel last van hebben.
 
+Ook belangrijk is dat deze gebouwen voor maar één doel gebruikt kunnen worden, exact waar ze voor gebouwd worden. De hardware die binnen word gebruikt zal binnen een paar jaar verouderd zijn, en mochten de bedrijven zelf het niet overleven dan zullen deze faciliteiten leeg komen te staan met geen manier om het voor iets anders te gebruiken.
+
 Wanneer er grote faciliteiten worden gebouwd in de buurt van een stad betekend dit vaak voor nieuwe economische mogelijkheden voor de inwoners, zoals nieuwe goed betaalde banen. Data centers draaien voornamelijk automatisch zonder dat hier personeel dagelijks hoeft te werken. Het is niet ongewoon om maar een klein aantal personeel rond te hebben lopen, maar uit het merendeel bestaat uit beveiliging.
 
-Uiterraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat je energie bespaard tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word of een niet-gegeneerde uitkomst had.
+AI maakt gebruik van een onevenregtige hoeveelheid energie, de data centers hebben een grote impact op hun omgeving en het milieu in het algemeen, en zij zullen exponentieel blijven groeien op de zoektocht naar betere varienten.
+
+Uiterraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat energie bespaard word tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben aan dezelfde taak. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word en een niet-gegeneerde uitkomst had.
 
 Lees verder:
 - <https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf>
@@ -114,6 +118,8 @@ Lees verder:
 - <https://www.researchgate.net/publication/403073048_The_data_heat_island_effect_quantifying_the_impact_of_AI_data_centers_in_a_warming_world>
 - <https://www.britannica.com/technology/Why-do-AI-data-centers-need-so-much-water>
 - <https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers>
+- <https://www.eesi.org/articles/view/data-centers-and-water-consumption>
+- <https://www.bbc.com/news/articles/cy8gy7lv448o>
 
 ---
 
