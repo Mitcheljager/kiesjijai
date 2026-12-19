@@ -32,6 +32,10 @@ De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht
 
 ## Hoe werkt AI eigenlijk
 
+> **In het kort**
+>
+> AI word getrained op data om patronen te herkennen en zo het meest waarschijnlijke vervolg op een instructie te kunnen berekenen. Het trainen van de AI vraagt om zo veel mogelijk data wat verwerkt word in grote datacenters. AI models worden op verschillende manieren getrained waardoor ze geschikt zijn voor andere doeleindes. Een model kan voor specifieke taken gebruikt worden door het een "harness" te geven. Een model met een harness word ook wel een "agent" genoemd. In veel systemen werken meerdere agents samen om een doel te bereiken.
+
 Voordat we kunnen kijken naar wat voor een impact AI heeft, is het goed om neer te leggen waar we het over hebben. We zullen het relatief kort (oke, niet heel kort) en eenvoudig houden. Hou daarbij in gedachten dat deze systemen erg complex en groot zijn en het opsommen hier van in een paar paragrafen niet een compleet beeld neer zet.
 
 AI komt in een hoop vormen en maten, wat wij nu voornamelijk kennen zijn "LLMs" (wat staat voor Large Language Models) en "Gen AI" (ook wel Generative AI). Dit zijn systemen die door middel van een groot aantal berekeningen patronen herkennen en zo het meest waarschijnlijke antwoord terug geven. Denk bijvoorbeeld aan wanneer je op je telefoon een bericht stuurt en er woorden voorgesteld worden die je kan gebruiken. Op jouw telefoon is dit niet AI en is het alleen gebaseerd op het vorige woord, maar met LLMs word het antwoord gebaseerd op zo veel mogelijk tekst. De vraag die jij stelde, een speciale set aan instructies, of volledige gesprekken. Deze tekst word opgesplitst in "tokens", waarbij elk token een betekenis heeft in een woord. Zo kan het woord "Supermarkt" bestaan uit 2 tokens (Super markt), "Alsjeblieft" uit 4 tokens (Als jeb lie ft), en "Computer" uit 1, afhankelijk van het AI model dat word gebruikt. De grootste models kunnen al gauw met 1 miljoen van deze tokens overweg, dat is meer dan een volledig boek! Het berekenen van een antwoord kan je vaak zien wanneer je een vraag stelt aan AI, je ziet de zin stukje bij beetje tevoorschijn komen. Dit komt omdat de AI voor elk token de volledige tekst weer af gaat om het volgende token te berekenen.
@@ -73,10 +77,6 @@ Machine Learning word vaak onder de AI verzamelnaam genoemd, maar dit is niet co
 
 **Scraping**. Het af gaan van websites om zo veel mogelijk data op te nemen. Een bot gaat elke pagina van een website af, vaak zonder een direct doel. Op de pagina vind de bot mogelijk meer links die het vervolgens ook af gaat. De bot slaat text, plaatjes, en andere data op de pagina op.
 
-### Even kort samenvatten
-
-AI word getrained op data om patronen te herkennen en zo het meest waarschijnlijke vervolg op een instructie te kunnen berekenen. Het trainen van de AI vraagt om zo veel mogelijk data wat verwerkt word in grote datacenters doormiddel van machine learning. AI models worden op verschillende manieren getrained waardoor ze geschikt zijn voor andere doeleindes, dit kan nog doelgerichter door een model een harness te geven. Een model met een harness word ook wel een agent genoemd. In veel systemen werken meerdere agents samen om een doel te bereiken.
-
 ---
 
 ## AI is fantastisch, in theorie
@@ -84,6 +84,10 @@ AI word getrained op data om patronen te herkennen en zo het meest waarschijnlij
 ---
 
 ## Datacenters, energie, en het milieu
+
+> **In het kort**
+>
+> AI maakt gebruik van een onevenregtige hoeveelheid energie, de datacenters hebben een grote impact op hun omgeving en het milieu in het algemeen, en zij zullen exponentieel blijven groeien op de zoektocht naar betere varienten.
 
 AI systemen vragen om veel energie. Het opslaan, verwerken, en berekenen van data kost gigantisch computer vermogen, en dat kost vervolgens enorm veel energie. Helaas is het berekenen van het daadwerkelijke energieverbruik onmogelijk. AI systemen houden hun energieverbruik geheim met het iedee dat deze cijfers concurrentie wellicht een iedee geven over wat voor een hardware er word gebruikt en hoe efficient de AI models zijn. Maar dit is maar een deel van het probleem, want enorm energieverbruikt komt op veel stappen voor. Bots gaan heel het internet af op zoek naar data, hier voor scrapen zij elke publieke website en pagina. Voor veel websites kan dit bekenenen dat zij honderden, duizenden, of zelfs miljoenen verzoeken moeten verwerken voor de AI. Deze bots zijn vaak erg aggresief en kunnen er zo tientallen verzoeken maken per seconde. Elke scraper verzamelt zijn eigen data en delen dit niet, dus data voor OpenAI, Anthropic, Google, en velen anderen, moeten allemaal opnieuw scrapen. Ook is dit niet iets dat maar een keer gebeurd, websites veranderen eenmaal vaak. Scrapers komen vaak terug, vooral op populaire websites met content die constant geupdate worden. Dit moet de server van de website vervolgens verwerken en dit kost tijd, energie, en uiterraard geld. Geld en energie waar de eigennaar van de website voor moet betalen, niet de scrapers. Deze kosten gaan verloren in het berekenen van de energie kosten van de AI zelf simpelweg omdat het onmogelijk is te weten hoe veel energie elke website gebruikt.
 
@@ -104,8 +108,6 @@ Datacenters worden vaak naast bestaande steden gebouwd. Dit is grotendeels om ge
 Ook belangrijk is dat deze gebouwen voor maar één doel gebruikt kunnen worden, exact waar ze voor gebouwd worden. De hardware die binnen word gebruikt zal binnen een paar jaar verouderd zijn, en mochten de bedrijven zelf het niet overleven dan zullen deze faciliteiten leeg komen te staan met geen manier om het voor iets anders te gebruiken.
 
 Wanneer er grote faciliteiten worden gebouwd in de buurt van een stad betekend dit vaak voor nieuwe economische mogelijkheden voor de inwoners, zoals nieuwe goed betaalde banen. Datacenters draaien voornamelijk automatisch zonder dat hier personeel dagelijks hoeft te werken. Het is niet ongewoon om maar een klein aantal personeel rond te hebben lopen, maar uit het merendeel bestaat uit beveiliging.
-
-AI maakt gebruik van een onevenregtige hoeveelheid energie, de datacenters hebben een grote impact op hun omgeving en het milieu in het algemeen, en zij zullen exponentieel blijven groeien op de zoektocht naar betere varienten.
 
 Uiterraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat energie bespaard word tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben aan dezelfde taak. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word en een niet-gegeneerde uitkomst had.
 
