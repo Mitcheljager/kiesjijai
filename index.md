@@ -101,7 +101,7 @@ Machine Learning word vaak onder de AI verzamelnaam genoemd, maar dit is niet co
 
 > **In het kort**
 >
-> AI maakt gebruik van een onevenredige hoeveelheid energie, water, en vaak doormiddel van fossiele brandstoffen. De datacenters hebben een grote impact op hun omgeving en het milieu in het algemeen, en zullen exponentieel blijven groeien in de zoektocht naar betere varianten.
+> AI maakt gebruik van een onevenredige hoeveelheid energie en water, vaak doormiddel van fossiele brandstoffen. De datacenters hebben een grote impact op hun omgeving en het milieu in het algemeen, en zullen exponentieel blijven groeien in de zoektocht naar betere varianten.
 
 Computer systemen vragen om veel energie, en AI datacenters komen hier niet onderuit. Het opslaan, verwerken, en berekenen van data kost gigantisch computer vermogen, en dat kost vervolgens enorm veel energie. Helaas is het berekenen van het daadwerkelijke energieverbruik onmogelijk. AI systemen houden hun energieverbruik geheim met het idee dat deze cijfers concurrentie wellicht een idee geven over wat voor een hardware er word gebruikt en hoe efficiënt de AI models zijn. Maar dit is maar een deel van het probleem, want enorm energieverbruik komt op veel stappen voor. Bots gaan heel het internet af op zoek naar data, hier voor scrapen zij elke publieke website en pagina. Voor veel websites kan dit betekenen dat zij honderden, duizenden, of zelfs miljoenen verzoeken moeten verwerken voor de AI. Deze bots zijn vaak erg agressief en kunnen er zo tientallen verzoeken maken per seconde. Elke scraper verzamelt zijn eigen data en delen dit niet, dus data voor OpenAI, Anthropic, Google, en velen anderen, moeten allemaal opnieuw scrapen. Dit is niet iets dat maar één keer gebeurd, websites veranderen uiteraard regelmatig. Scrapers komen vaak terug, vooral op populaire websites met content die constant geüpdatet word. Het is inmiddels niet ongewoon voor een website om 60, 70, of zelfs 80% van al hun verzoeken aan bots uitgeeft. Deze verzoeken moet de server van de website vervolgens verwerken zoals ieder ander verzoek en dit kost tijd, energie, en uiteraard geld. Geld en energie waar de eigenaar van de website voor moet betalen, niet de scrapers. Deze kosten gaan verloren in het berekenen van de energie kosten van de AI zelf simpelweg omdat het onmogelijk is te weten hoeveel elk verzoek kost.
 
@@ -141,6 +141,110 @@ Lees verder:
 - [Google kapt illegaal 250.000 bomen, Finnen vragen strengere regels datacenters](https://nos.nl/artikel/2636454-google-kapt-illegaal-250-000-bomen-finnen-vragen-strengere-regels-datacenters)
 
 </footer>
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Oorlog, surveillance en aansprakelijkheid
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Materiaal omtrent sexueel misbruik
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Gestolen werk
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Subsidies en afhankelijkheid
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Censureren van de bron van waarheid
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Bevooroordeeld vanaf het begin
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Verzwakking van cognitieve functies
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Versterken van verkeerde ideeen
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Verdwijnen van het internet
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Impact op kinderen
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Cybercriminaliteit
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Influentie op de politiek
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Geloofwaardigheid en misinformatie
 
 </section>
 
