@@ -9,7 +9,7 @@
   --text-color-alternative: light-dark(#756565, #908080);
   --text-color-emphasis: light-dark(#000, #fff);
 
-  --gutter: clamp(1.5rem, 7vw, 5rem);
+  --gutter: clamp(1rem, 6vw, 5rem);
 }
 
 * {
@@ -121,9 +121,12 @@ li a {
 blockquote {
   border: 2px dashed var(--text-color-alternative);
   margin: 1.5rem 0;
-  padding: 1.5rem;
+  padding: 1rem;
   background: var(--background-blockquote);
-  font-size: 1.1rem;
+
+  @media (min-width: 750px) {
+    padding: 1.5rem;
+  }
 
   *:first-child {
     margin-top: 0;
