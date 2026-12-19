@@ -2,7 +2,6 @@
   color-scheme: light dark;
 
   --background-body: light-dark(#fcfcff, #111115);
-  --background-code: light-dark(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.5));
   --background-blockquote: light-dark(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.2));
   --primary-color: light-dark(#be2cc9, #00ffff);
   --text-color: light-dark(#665555, #ccbbbb);
@@ -137,79 +136,10 @@ blockquote {
   }
 }
 
-code {
-  background: var(--background-code);
-  color: light-dark(#554444, #eedddd);
-  outline: 2px dotted var(--text-color-alternative);
-  padding: 0 0.35em;
-  font-family: 'Courier New', Courier, Consolas, monospace;
-}
-
-pre {
-  width: 100%;
-  padding: 1.5rem;
-  overflow: auto;
-  scrollbar-width: thin;
-  border: 2px dotted var(--text-color-alternative);
-  background: var(--background-code);
-
-  code {
-    display: block;
-    padding: 0;
-    outline: none;
-    background: transparent;
-  }
-}
-
 time {
   color: var(--text-color-alternative);
   font-style: italic;
   font-size: 0.8em;
-}
-
-video,
-img {
-  display: inline-block;
-  width: 100%;
-  height: auto;
-  background: var(--background-code);
-}
-
-@media (min-width: 750px) {
-  video,
-  img {
-    width: 120%;
-    margin-left: -10%;
-  }
-}
-
-@media (min-width: 900px) {
-  video,
-  img {
-    width: 140%;
-    margin-left: -20%;
-  }
-}
-
-img[inline] {
-  width: auto;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-figure {
-  margin: 1.5rem 0;
-
-  img {
-    display: block;
-  }
-}
-
-figcaption {
-  color: var(--text-color-alternative);
-  font-size: 0.8em;
-  text-align: center;
-  font-style: italic;
 }
 
 mark {
