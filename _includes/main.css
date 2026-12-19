@@ -242,3 +242,12 @@ u {
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='10'><path d='M0 5 Q 30 0, 60 5 T 120 5' stroke='%23706060' fill='transparent' stroke-width='2' stroke-linecap='round'/></svg>");
   }
 }
+
+section footer {
+  all: unset;
+  display: block;
+
+  &::before {
+    display: none;
+  }
+}

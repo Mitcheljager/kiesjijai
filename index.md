@@ -3,6 +3,8 @@ layout: default
 title: "Informatie omtrent de gevolgen van AI"
 ---
 
+<section markdown="1">
+
 # Kies jij <mark>Ai</mark>?
 
 - Wist je dat <mark>Ai</mark> erg slecht is voor <u>het milieu</u>?
@@ -28,7 +30,11 @@ In het dagelijks leven maken wij een hoop keuzen, veel hier van zijn normaal en 
 
 De volgende generatie zal opgroeien met AI. Wat nu nieuw, mysterieus en wellicht overweldigend is, zal over 10 of 20 jaar volkomen normaal zijn. Daarom is het belangrijk om bewust te zijn van de negatieve gevolgen zodat we een keuze kunnen maken. Een keuze die geïnformeerd is, een keuze die invloed heeft op andere, een keuze die zorgt dat ook de volgende generatie keuzes heeft om te maken. Mocht je na het lezen van de volgende stukken het niet eens zijn met de boodschap dan is dat oké, want dan is dat jouw keuze.
 
+</section>
+
 ---
+
+<section markdown="1">
 
 ## Hoe werkt AI eigenlijk
 
@@ -77,11 +83,19 @@ Machine Learning word vaak onder de AI verzamelnaam genoemd, maar dit is niet co
 
 **Scraping**. Het af gaan van websites om zo veel mogelijk data op te nemen. Een bot gaat elke pagina van een website af, vaak zonder een direct doel. Op de pagina vind de bot mogelijk meer links die het vervolgens ook af gaat. De bot slaat text, plaatjes, en andere data op de pagina op.
 
+</section>
+
 ---
+
+<section markdown="1">
 
 ## AI is fantastisch, in theorie
 
+</section>
+
 ---
+
+<section markdown="1">
 
 ## Datacenters, energie, en het milieu
 
@@ -111,6 +125,8 @@ Wanneer er grote faciliteiten worden gebouwd in de buurt van een stad betekend d
 
 Uiterraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat energie bespaard word tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben aan dezelfde taak. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word en een niet-gegeneerde uitkomst had.
 
+<footer markdown="1">
+
 Lees verder:
 - [Environmental cost of AI'S energy use; Carbon, Water and Land Footprints](https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf)
 - [How much energy do data centers and artificial intelligence use?](https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use)
@@ -124,8 +140,16 @@ Lees verder:
 - ['I can't drink the water' - life next to a US data centre](https://www.bbc.com/news/articles/cy8gy7lv448o)
 - [Google kapt illegaal 250.000 bomen, Finnen vragen strengere regels datacenters](https://nos.nl/artikel/2636454-google-kapt-illegaal-250-000-bomen-finnen-vragen-strengere-regels-datacenters)
 
+</footer>
+
+</section>
+
 ---
+
+<section markdown="1">
 
 Met al deze punten in gedachten, kies jij AI? Dat is uiteraard een oneerlijke vraag, want in het echte leven is het allemaal niet zo eenzijdig. We worden gevraagd om elke dag om een hoop te geven, om een hoop keuzes te maken. Het milieu gaat achteruit, boodschappen worden duurder, oorlogen maken opties ingewikkelder, en nu word je ook gevraagd om over AI na te gaan denken. Je hoeft de keuze niet nu te maken, en je hoeft niet altijd dezelfde keuze te maken. De volgende keer dat je een e-mail moet schrijven, de volgende keer dat een flier in elkaar gezet moet worden, of de volgende keer dat je je afvraagt wie die ene acteur ook al weer is, denk bewust na over het gebruik van AI, en maak de keuze.
 
 AI is niet altijd makkelijk te herkennen, maar als je het opmerkt, kies er eventueel ook om om anderen te informeren wat voor een gevolgen hun keuzes hebben.
+
+</section>
