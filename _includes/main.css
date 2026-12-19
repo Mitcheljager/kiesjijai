@@ -92,7 +92,12 @@ h3 {
 
 a {
   color: var(--primary-color);
-  text-decoration: underline dashed;
+  text-decoration: underline dotted 2px;
+
+  &:hover {
+    text-decoration-thickness: 3px;
+    color: var(--text-color-emphasis);
+  }
 }
 
 strong {
