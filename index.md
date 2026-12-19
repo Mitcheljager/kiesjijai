@@ -112,17 +112,17 @@ Wanneer er grote faciliteiten worden gebouwd in de buurt van een stad betekend d
 Uiterraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat energie bespaard word tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben aan dezelfde taak. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word en een niet-gegeneerde uitkomst had.
 
 Lees verder:
-- <https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf>
-- <https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use>
-- <https://www.dw.com/en/cloud-computing-data-energy-fossil-fuels-renewable-energy-artificial-intelligence/a-76873187>
-- <https://www.northcdatacenters.com/blogs/wat-maakt-een-ai-datacenter-anders-dan-een-traditioneel-datacenter/>
-- <https://www.sciencedirect.com/science/article/pii/S2214509525010630>
-- <https://www.researchgate.net/publication/403073048_The_data_heat_island_effect_quantifying_the_impact_of_AI_data_centers_in_a_warming_world>
-- <https://www.britannica.com/technology/Why-do-AI-data-centers-need-so-much-water>
-- <https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers>
-- <https://www.eesi.org/articles/view/data-centers-and-water-consumption>
-- <https://www.bbc.com/news/articles/cy8gy7lv448o>
-- <https://nos.nl/artikel/2636454-google-kapt-illegaal-250-000-bomen-finnen-vragen-strengere-regels-datacenters>
+- [Environmental cost of AI'S energy use; Carbon, Water and Land Footprints](https://unu.edu/sites/default/files/2026-10/UNU-INWEH-Report-The_Env_Cost_of_AI-2026.pdf)
+- [How much energy do data centers and artificial intelligence use?](https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use)
+- [Can data centers be green?](https://www.dw.com/en/cloud-computing-data-energy-fossil-fuels-renewable-energy-artificial-intelligence/a-76873187)
+- [Wat maakt een AI datacenter anders dan een traditioneel datacenter?](https://www.northcdatacenters.com/blogs/wat-maakt-een-ai-datacenter-anders-dan-een-traditioneel-datacenter/)
+- [A comprehensive review on CO₂ utilization in cement and concrete: From microstructural transformations to structural applications](https://www.sciencedirect.com/science/article/pii/S2214509525010630)
+- [The data heat island effect: quantifying the impact of AI data centers in a warming world](https://www.researchgate.net/publication/403073048_The_data_heat_island_effect_quantifying_the_impact_of_AI_data_centers_in_a_warming_world)
+- [Why do AI data centers need so much water?](https://www.britannica.com/technology/Why-do-AI-data-centers-need-so-much-water)
+- [Communities Are Raising Noise Pollution Concerns About Data Centers](https://www.eesi.org/articles/view/communities-are-raising-noise-pollution-concernsabout-data-centers)
+- [Data Centers and Water Consumption](https://www.eesi.org/articles/view/data-centers-and-water-consumption)
+- ['I can't drink the water' - life next to a US data centre](https://www.bbc.com/news/articles/cy8gy7lv448o)
+- [Google kapt illegaal 250.000 bomen, Finnen vragen strengere regels datacenters](https://nos.nl/artikel/2636454-google-kapt-illegaal-250-000-bomen-finnen-vragen-strengere-regels-datacenters)
 
 ---
 
