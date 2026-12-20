@@ -166,6 +166,8 @@ AI gebruik is niet gelimiteerd tot wapens en surveillance, het word ook gebruikt
 
 Ook Nederlandse Defensie systemen zijn afhankelijk van het Maven AI-systemen van het Amerikaanse Palantir. Medewerkers van Palantir hebben zo ook toegang tot staatsgeheime en gevoelige intelligentie uit Nederland. Tegen 2028 wil Defensie af van deze systemen om het met een Europees alternatief te vervangen.
 
+Het is moeilijk te bevatten, maar in veel gevallen zijn de model die je gebruikt voor het schrijven van een e-mail en het genereren van een leuke afbeelding dezelfde models die gebruikt worden voor militaire wapens. Uiteraard met afwijkende veiligheidsregels en training. Gebruik van AI voor persoonlijke doeleindes draagt direct bij aan het ontwikkelen van models die gebruikt worden om een raket een gebouw in te sturen.
+
 Lees verder:
 - [What Is Maven Smart System, and What Does It Do?](https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do)
 - [The Iran war highlights the creeping use of AI in warfare](https://www.chathamhouse.org/2026/03/iran-war-highlights-creeping-use-ai-warfare)
