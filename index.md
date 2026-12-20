@@ -216,6 +216,19 @@ Lees verder:
 
 ## Gestolen werk
 
+Het internet is gebouw op al het creatieve, gekke, en open werk van gelijkwaardige mensen. Forums gevuld met oprechte discussies, vragen beantwoord voor niets anders dan een wil om te helpen, portfolio's vol met geweldige kunst, een oneindige bron aan kennis, en nog zo veel meer. Allemaal over velen jaren opgebouwd door mensen wie elkaar willen, wie hun creativiteit willen delen, en wie simpelweg hun tijd gaven met geen verwachting van iets terug. Uiteraard stopt die niet bij open en vrij werk, het internet zit eveneens vol met werk van hardwerkende mensen. Programma's met een jarenlange geschiedenis, verzamelingen aan privé en eigen code, nieuwswebsites met decennium aan artikelen, miljoenen uren aan video, een zee aan muziekgolven, het houd niet op. AI gebruikt de data van heel het internet om zijn eigen zakken te vullen. Open en hard werk gestolen met het doel om het te verbergen achter een abonnement.
+
+Het eindigt niet met het internet, zo bleek het dat Meta voor 81.7 terrabyte aan boeken had gedownload van verschillende sites. Sites die inmiddels gesloten zijn voor het illegaal hosten van content zonder rechten. Nvidia werd ook aangeklaagd voor het illegaal verwerken van meer dan 190 duizend boeken, wie ook toegaf meer dan 426 duizend uur aan video per dag te downloaden. Het blijft ook niet bij online content, Project Vellum van Meta is initiatief om fysieke boeken te scannen die tijdens het scannen worden vernietigd. Tegen oktober 2025 hadden zij 2.39 miljoen boeken aangeschaft en hier 1.23 miljoen van verwerkt. Het doel staat op 20 miljoen.
+
+Dit zijn standaard praktijken onder elk AI bedrijf. Als data toegankelijk is, vrij of achter slot, word het opgenomen door AI. Het uiteindelijke doel van deze bedrijven is om de oorsprong van dit content te vervangen met hun eigen AI gegenereerde content.
+
+Lees verder:
+- [Meta staff torrented nearly 82TB of pirated books for AI training — court records reveal copyright violations](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-staff-torrented-nearly-82tb-of-pirated-books-for-ai-training-court-records-reveal-copyright-violations)
+- [Schrijvers woedend na 'diefstal' door Meta: ruim 600 meldingen bij auteursbond](https://nos.nl/nieuwsuur/artikel/2576486-schrijvers-woedend-na-diefstal-door-meta-ruim-600-meldingen-bij-auteursbond)
+- [We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility](https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/)
+- [Nvidia accused of trying to cut a deal with Anna’s Archive for high‑speed access to the massive pirated book haul — allegedly chased stolen data to fuel its LLMs](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-accused-of-trying-to-cut-a-deal-with-annas-archive-for-high-speed-access-to-the-massive-pirated-book-haul-allegedly-chased-stolen-data-to-fuel-its-llms)
+- [AI Is Theft](https://dissentmagazine.org/article/ai-property-data-theft-anthropic/)
+
 </section>
 
 ---
