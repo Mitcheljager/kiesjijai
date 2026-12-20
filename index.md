@@ -148,7 +148,52 @@ Lees verder:
 
 <section markdown="1">
 
-## Oorlog, surveillance en aansprakelijkheid
+> **In het kort**
+>
+> AI-aangestuurde systemen worden gebruikt in huidige en toekomstige oorlogen en conflicten om op zowel grote als kleine schaal enorme schade aan te richten, maar daarbij ontelbare doden. Betrouwbaarheid van informatie uit deze systemen is schokkend laag wat leid tot veel onschuldige doden. De capaciteit van AI geeft toegang tot acties die voorheen onmogelijk waren. Afhankelijkheid van Amerikaanse bedrijven in Defensie-systemen in niet alleen Nederland, maar over heel de wereld, kan tot grote problemen leiden.
+
+## Oorlog en aansprakelijkheid
+
+Op 28 februari 2026 lanceerde Amerika een aanval op Iran met meerdere raketten onder de codenaam "Operation Epic Fury" (Operatie Epische Woede, in het Nederlands). De eerst golf aan aanvallen bestond uit negen raketten. Twee van deze raketten raakte bewust en doelgericht een school voor kleine kinderen. Hierbij kwamen 156 mensen om, waaronder 120 kinderen, 26 docenten, 7 ouders, een buschauffeur, en een apothekersassistent. Naar verwachting zijn er nog drie extra kinderen omgekomen, maar van hun lichamen is niets terug gevonden, wel is hun kleding gevonden. Dit was niet de enige doelwit, Operation Epic Fury bestond uit meer dan 7.000 doelwitten. De intelligentie voor deze aanval liep op een systeem genaamd "Maven". Dit is een surveillance systeem eerst ontwikkeld door Google onder een militair contract, maar was na protest overgenomen in 2018 door Palantir Technologies. AI (Claude, toentertijd) en machine learning word in het systeem gebruikt om analyse te maken van satelliet afbeeldingen en grote hoeveelheden data op mogelijke doelwitten. De school was als één van deze doelwitten aangegeven. Uit analyse bleek dat hoewel de school inderdaad een militair complex geweest was tijdens de oorlog tussen Iran en Iraq, welke eindigde in 1988. Het Maven systeem is afgegaan op oude data. Uiteraard is dit uiteindelijk een menselijke fout, de data had geüpdatet moeten worden, en de aanval was waarschijnlijk goedgekeurd door een persoon. Exact hoe veel AI hier een hand heeft in gehad zullen we nooit weten, maar dit markeert een verandering in hoe oorlog gevoerd word en wie er mogelijk aansprakelijk gehouden word.
+
+Israël maakt gebruik van verschillende AI-geassisteerde systemen, waar onder het beruchte "Lavender" systeem. Dit systeem analyseert de 2.3 miljoen inwoners van Gaza om te bepalen of zij mogelijk relaties met Hamas of Palestinian Islamic Jihad hebben. Deze data was voornamelijk gebaseerd op telefoongegevens, waaronder privé gesprekken. Tijdens de aanval in oktober 2023 hing Israël  enorm op de vindingen van dit systeem om zo 37 duizend Palestijnen te markeren. Na het markeren van een doelwit moest vervolgens een mens dit doelwit goedkeuren voor een raketinslag, maar dit was voornamelijk een formaliteit. Per doelwit werd er vaak nog geen 20 seconden gekeken of het klopte en werd er voornamelijk alleen gekeken of het persoon mannelijk was. Dit was ondanks dat het bekend was dat het systeem fouten maakt in 10 procent van de gevallen. Hier onder vielen ook mensen die alleen een erg losse associaties met militaire groepen had, of totaal geen. Om een raketinslag in te plannen was er uiteraard ook een locatie en tijd nodig, dit was vaak de woning van de mensen op tijden dat ze waarschijnlijk thuis waren, zoals in de avond of nacht. Deze mensen waren niet alleen, zij woonde eventueel met vrouw, kinderen, en omwonende. Elk doelwit kreeg een "Naza" score, het aantal mogelijk onschuldige bijstanders die ook om zouden komen mij de inslag. Deze score werd gebruikt om te bepalen of de inslag gerechtvaardigd was. In sommige gevallen werden Nazas was 3 tot 7 gezien als prima, maar er zijn ook gevallen met tientallen of zelfs honderden bijkomenen slachtoffers. Dit systeem kreeg de naam "Where's Daddy". De Israëlische mensen die de vindingen van de AI systemen moesten beoordelen beschreven dit in sommige gevallen als vergelijkbaar met een computer spel waar ze met zijn allen in een ruimte zo veel mogelijk doelwitten proberen te raken. Dit heeft de levens van minstens 78 duizend mensen gekost.
+
+Op 3 januari 2026 lanceerde Amerika een militaire aanval op Venezuela met als doelwit om de toen president Nicolás Maduro en zijn vrouw Cilia Flores te gijzelen. Hierbij kwamen ongeveer 80 mensen om. Het doel van deze missie was toegang tot olie en zeldzame aarden die gebruikt worden in het bouwen van computer (AI) systemen. Tijdens deze aanval was gebruik gemaakt van Anthropic's AI model Claude om intelligentie te verstrekken. Anthropic's CEO, Dario Amodei, maakte een verklaring tegen deze actie en noemde Anthropic's standpunten als directe opposiete tegen het gebruik van Claude in gelijke militaire acties, ook noemde hij dat AI systemen niet betrouwbaar genoeg zijn. Als gevolg hier op liet Amerika per direct relaties met Anthropic vallen en noemde het bedrijf een "supply chain risk". Enkele uren later stapte Sam Altman van OpenAI (ChatGPT) in om zich aan te melden als vervanging van Anthropic, met als stipulatie "[to] de-escalate away from legal and governmental actions and toward reasonable agreements.". Met andere woorden, meer vrijheid voor ontwikkelaars van AI systemen. Hoe wel dit in eerste opzichten een goed standpunt van Anthropic leek te zijn, zijn zij hier als snel in mening over veranderd en zijn inmiddels weer hard opzoek naar militaire, defensie, en surveillance gerelateerde contracten binnen overheidsinstanties.
+
+In de oorlog tussen Rusland en Ukraine word gebruik gemaakt van verschillende autonomen drones. Lupynis drones maken gebruik van machine vision (wat niet strikt AI is) getraind is op uren aan gevechtsbeelden om doelwitten te herkennen, zoals voertuigen, tanks, en andere drones. De drones vliegen automatisch naar gekozen doelwitten om vervolgens een explosief af te zetten. In een recent geval was een Russische drone afgestuurd op een tankstation en was getraind om gastanks te herkennen. Eenmaal bij zijn doelwit aangekomen ging er wat mis en faalde de drone in het behalen van het doel, in plaats daarvan blies het in de buurt op waarbij 3 onschuldige omstanders omkwamen. Dit was het eerste bekende geval van AI aangestuurde drones in deze oorlog, en markeert een komst van meer. Zo word de oorlog gebruikt als een oefenterrein voor AI aangestuurde wapens.
+
+AI gebruik is niet gelimiteerd tot wapens en surveillance, het word ook gebruikt voor recruitment in het leger. Zo maakt Rusland gebruik van verschillende AI systemen om mensen uit andere landen naar Rusland te lokken onder het mom van aantrekkelijke ongerelateerde banen. Hierbij werden systemen van Anthropic, OpenAI, en Meta voor verschillende doeleindes gebruikt. Deze banen waren simpelweg een plooi om mensen in het Russische leger te krijgen. Dit soort propaganda is niet nieuw, maar de schaal en geloofwaardigheid neemt toe door hoe makkelijk het is om AI voor dit soort doeleindes te gebruiken.
+
+Ook Nederlandse Defensie systemen zijn afhankelijk van het Maven AI-systemen van het Amerikaanse Palantir. Medewerkers van Palantir hebben zo ook toegang tot staatsgeheime en gevoelige intelligentie uit Nederland. Tegen 2028 wil Defensie af van deze systemen om het met een Europees alternatief te vervangen.
+
+Lees verder:
+- [What Is Maven Smart System, and What Does It Do?](https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do)
+- [The Iran war highlights the creeping use of AI in warfare](https://www.chathamhouse.org/2026/03/iran-war-highlights-creeping-use-ai-warfare)
+- [Operation Epic Fury Fact Sheet](https://media.defense.gov/2026/Mar/16/2003899496/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET.PDF)
+- [Letter to Google C.E.O](https://static01.nyt.com/files/2018/technology/googleletter.pdf)
+- [Defensie wil binnen twee jaar af van software van omstreden bedrijf Palantir](https://www.nu.nl/tech/6397983/defensie-wil-binnen-twee-jaar-af-van-software-van-omstreden-bedrijf-palantir.html)
+- [Omstreden techbedrijf Palantir kan bij geheime data van Defensie](https://www.ftm.nl/artikelen/omstreden-techbedrijf-palantir-kan-bij-geheime-data-van-defensie)
+- [stopkiller.ai](https://stopkiller.ai/)
+- [‘Lavender’: The AI machine directing Israel’s bombing spree in Gaza](https://www.972mag.com/lavender-ai-israeli-army-gaza/)
+- [Wat is het Israëlische AI-systeem dat doelwitten zoekt, vindt, en doodt?](https://www.rtl.nl/nieuws/artikel/5445856/lavender-het-israelische-ai-systeem-dat-doelwitten-doodt)
+- [Schaduwoorlog - Hoe Israël AI inzet om Palestijnen te doden](https://www.volkskrant.nl/podcast/schaduwoorlog/hoe-isra-l-ai-inzet-om-palestijnen-te-doden/)
+- [Death by algorithm: the human cost of AI on the battlefield](https://theconversation.com/death-by-algorithm-the-human-cost-of-ai-on-the-battlefield-296080)
+- [US used Anthropic's Claude during the Venezuela raid, WSJ reports](https://www.reuters.com/world/americas/us-used-anthropics-claude-during-the-venezuela-raid-wsj-reports-2026-02-13/)
+- [Statement from Dario Amodei on our discussions with the Department of War](https://www.anthropic.com/news/statement-department-of-war)
+- [Anthropic (Re-)Enlists for War](https://prospect.org/2026/08/27/anthropic-reenlists-for-war-defense-department-ai/)
+- [Head of National Security Sales (DoW/IC)](https://job-boards.greenhouse.io/anthropic/jobs/5391504008)
+- [How AI drones are influencing the course of the Ukraine war](https://www.npr.org/2026/10/29/g-s1-147496/ukraine-ai-drones-war-russia)
+- [How Russian Operators Use A.I. to Lure Foreingers Into War](https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html)
+- [Ukraine documents first civilian deaths caused by an experimental Russian AI-controlled drone, NYT reports](https://theins.press/en/news/296403)
+- [AI targeting by Russian drones puts Ukrainians in greater peril, experts warn](https://en.philenews.com/international/ai-targeting-by-russian-drones-puts-ukrainians-in-greater-peril-experts-warn/)
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Surveillance en privacy
 
 </section>
 
