@@ -239,7 +239,7 @@ Lees verder:
 
 <section markdown="1">
 
-## Subsidies en afhankelijkheid
+## Subsideren en afhankelijkheid
 
 </section>
 
@@ -312,6 +312,22 @@ Lees verder:
 <section markdown="1">
 
 ## Geloofwaardigheid en misinformatie
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Identiteit, plagtiaat en auteursrecht
+
+</section>
+
+---
+
+<section markdown="1">
+
+## Breken van sociale normen
 
 </section>
 
