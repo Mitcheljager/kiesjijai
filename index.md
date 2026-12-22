@@ -238,6 +238,7 @@ Lees verder:
 - [AI‑generated child sexual abuse material: what’s the harm?](https://link.springer.com/article/10.1007/s00146-026-02932-y)
 - [CSAM Users in the Dark Web: Protecting Children Through Prevention](https://www.suojellaanlapsia.fi/en/post/csam-users-in-the-dark-web-protecting-children-through-prevention)
 - [A brief history of deepfakes](https://www.realitydefender.com/insights/history-of-deepfakes)
+- [Nudify Me: The Legal Implications of AI-Generated Revenge Porn](https://www.jdsupra.com/legalnews/nudify-me-the-legal-implications-of-ai-2348218/)
 
 </footer>
 
