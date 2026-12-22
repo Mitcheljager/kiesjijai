@@ -171,6 +171,8 @@ Ook Nederlandse Defensie systemen zijn afhankelijk van het Maven AI-systemen van
 
 Het is moeilijk te bevatten, maar in veel gevallen zijn de model die je gebruikt voor het schrijven van een e-mail en het genereren van een leuke afbeelding dezelfde models die gebruikt worden voor militaire wapens. Uiteraard met afwijkende veiligheidsregels en training. Gebruik van AI voor persoonlijke doeleindes draagt direct bij aan het ontwikkelen van models die gebruikt worden om een raket een gebouw in te sturen.
 
+<footer markdown="1">
+
 Lees verder:
 - [What Is Maven Smart System, and What Does It Do?](https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do)
 - [The Iran war highlights the creeping use of AI in warfare](https://www.chathamhouse.org/2026/03/iran-war-highlights-creeping-use-ai-warfare)
@@ -193,6 +195,8 @@ Lees verder:
 - [AI targeting by Russian drones puts Ukrainians in greater peril, experts warn](https://en.philenews.com/international/ai-targeting-by-russian-drones-puts-ukrainians-in-greater-peril-experts-warn/)
 - [Exclusive: US military had close call after using AI for false intelligence report, sources say](https://edition.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship)
 
+</footer>
+
 </section>
 
 ---
@@ -207,7 +211,35 @@ Lees verder:
 
 <section markdown="1">
 
-## Materiaal omtrent sexueel misbruik
+## Wraak- en kinderporno
+
+Voordat AI bestond in de vorm hoe wij het nu kennen was er al een opkomst van zogenaamde "deepfakes". Dit zijn afbeeldingen of video's waar in een persoon is vervangen door iemand anders. Dit soort technologie werd al snel misbruikt voor verschillende doeleindes, zoals het vervangen van personen in pornografisch materiaal met andere echte mensen. Dit ging een niveau verder met zogenaamde "nudify" apps, waarmee echte foto's bewerkt kunnen worden om ze digitaal uit te kleden. AI neemt dit nog een sprong verder door volledig nieuwe afbeeldingen te genereren zonder dat hier echte mensen in voor hoeven te komen.
+
+De hoeveelheid, het gemak, en de snelheid van het produceren van dit soort materiaal is exponentieel toegenomen, met serieuze gevolgen. Dit word gebruikt voor chantage, wraak, seksuele bevrediging, of om iemand belachelijk te maken. Denk hierbij bijvoorbeeld aan het delen van nep foto's van een ex, het verwerken van bekende mensen in pornografisch materiaal, of iemand chanteren met het delen van naakt foto's. Met deepfakes was dit in veel gevallen nog terug te traceren naar de originele foto, maar AI kan volledig uniek materiaal genereren. Dit is niet gelimiteerd aan foto's, ook kan het volledige video's of live cam beelden maken. De schaamte ontremd dit soort materiaal kan erg traumatiserend zijn voor de betrokkenen, en het zoeken van hulp is niet makkelijk.
+
+Dit soort materiaal is niet gelimiteerd aan volwassenen, ook het aantal kinderporno dat gemaakt word doormiddel van AI sterk aan het toenemen. Vaak word dit goed gepraat onder het excuus dat er geen slachtoffers zijn aangezien het materiaal nep gegenereerde onderwerpen bevat. Dit niet het geval, veel van dit soort content bevat eerdere slachtoffers die nu er nu opnieuw bij betrokken worden, bekende personen zoals acteurs en muzikanten, of personen die bij de maker bekend zijn. Zo zijn er gevallen geweest van leraren die hun studenten als onderwerp gebruiken, of kinderen zelf die van klasgenoten, of andere bij hun bekende, afbeeldingen en video's maakte. In veel gevallen (meer dan 65%) vallen van de afbeeldingen onder de ergste categorie, wat betekend dat het onderwerp word weergegeven in sterk seksuele of gewelddadige scenario's.
+
+Daders die op zoek zijn naar dit soort materiaal nemen ook niet snel genoegen met alleen foto's. In een onderzoek onder 8484 respondenten gaf 44% aan dat na het bekijken van dit soort materiaal ze gedacht hadden om direct contact op ze zoeken met kinderen via online platformen, 37% gaf aan dit ook daadwerkelijk gedaan te hebben. Door de toegankelijkheid, en door het verantwoorden van nep beelden, word dit materiaal sneller genormaliseerd waardoor het aantal daders toeneemt.
+
+De enorme toename aan dit soort materiaal betekend dat organisaties die te maken hebben met meldingen overspoelt worden. Zo waren in 2025 8029 meldingen gemaakt bij het IWF in het Verenigd Koninkrijk voor AI gegenereerde foto's, en 3443 video's. Dit was een toename van 26385% op het jaar daarvoor.
+
+AI models getraind specifiek voor dit soort doeleindes worden rondgedeeld op het dark web, waar zowel de models zelf als de content veel geld opleveren. De models worden met iedere iteratie beter en meer toegankelijk. Het genereren van dit materiaal word over het algemeen gedaan via locale models, niet models op de cloud zoals ChatGPT of Claude. Maar ook online models zijn in het verleden in staat geweest dit te kunnen. Zo is Grok (xAI) in zijn eerste weken gebruikt om afbeeldingen te genereren. Dit is sinds dien niet meer mogelijk via het platform zelf, maar het roept wel de vraag op wat deze models kunnen voor de ontwikkelaars van deze technologie wanneer ze achter de schermen niet gelimiteerd zijn.
+
+<footer markdown="1">
+
+Lees verder:
+
+- [AI Revenge Pornography: The Emerging Crisis of Synthetic Sexual Abuse](https://www.digitalresistance.org.uk/ai-revenge-pornography/)
+- [Deep-Fake Revenge Porn: The intersection of Artificial Intelligence and Revenge porn for a Modern Attack on Women](https://digitalcommons.csumb.edu/caps_thes_all/2000/)
+- [How AI deepfakes have skirted revenge porn laws ](https://news.harvard.edu/gazette/story/2026/01/how-ai-deepfakes-have-skirted-revenge-porn-laws/)
+- [‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb)
+- [Key Findings: AI CSAM Statistics for 2025-2026](https://www.iwf.org.uk/about-us/why-we-exist/our-research/how-ai-is-being-abused-to-create-child-sexual-abuse-imagery/)
+- [When Grok Generates Child‑Like Sexual Imagery, Turning It Off Isn’t Optional](https://www.forbes.com/sites/larsdaniel/2026/01/10/when-grok-generates-childlike-sexual-imagery-turning-it-off-isnt-optional/)
+- [AI‑generated child sexual abuse material: what’s the harm?](https://link.springer.com/article/10.1007/s00146-026-02932-y)
+- [CSAM Users in the Dark Web: Protecting Children Through Prevention](https://www.suojellaanlapsia.fi/en/post/csam-users-in-the-dark-web-protecting-children-through-prevention)
+- [A brief history of deepfakes](https://www.realitydefender.com/insights/history-of-deepfakes)
+
+</footer>
 
 </section>
 
@@ -227,12 +259,16 @@ Het eindigt niet met het internet, zo bleek het dat Meta voor 81.7 terrabyte aan
 
 Dit zijn standaard praktijken onder elk AI bedrijf. Als data toegankelijk is, vrij of achter slot, word het opgenomen door AI. Het uiteindelijke doel van deze bedrijven is om de oorsprong van dit content te vervangen met hun eigen AI gegenereerde content.
 
+<footer markdown="1">
+
 Lees verder:
 - [Meta staff torrented nearly 82TB of pirated books for AI training — court records reveal copyright violations](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-staff-torrented-nearly-82tb-of-pirated-books-for-ai-training-court-records-reveal-copyright-violations)
 - [Schrijvers woedend na 'diefstal' door Meta: ruim 600 meldingen bij auteursbond](https://nos.nl/nieuwsuur/artikel/2576486-schrijvers-woedend-na-diefstal-door-meta-ruim-600-meldingen-bij-auteursbond)
 - [We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility](https://www.404media.co/we-tracked-a-shipment-of-rare-books-it-ended-at-an-amazon-ai-training-facility/)
 - [Nvidia accused of trying to cut a deal with Anna’s Archive for high‑speed access to the massive pirated book haul — allegedly chased stolen data to fuel its LLMs](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-accused-of-trying-to-cut-a-deal-with-annas-archive-for-high-speed-access-to-the-massive-pirated-book-haul-allegedly-chased-stolen-data-to-fuel-its-llms)
 - [AI Is Theft](https://dissentmagazine.org/article/ai-property-data-theft-anthropic/)
+
+</footer>
 
 </section>
 
