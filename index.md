@@ -123,7 +123,7 @@ Ook belangrijk is dat deze gebouwen voor maar één doel gebruikt kunnen worden,
 
 Wanneer er grote faciliteiten worden gebouwd in de buurt van een stad betekend dit vaak voor nieuwe economische mogelijkheden voor de inwoners, zoals nieuwe goed betaalde banen. Datacenters draaien voornamelijk automatisch zonder dat hier personeel dagelijks hoeft te werken. Het is niet ongewoon om maar een klein aantal personeel rond te hebben lopen, maar uit het merendeel bestaat uit beveiliging.
 
-Uiteraard is er een tegen argument te maken dat de tijd die gewonnen word met AI betekend dat energie bespaard word tijdens de tijd die je zelf op jouw computer gespendeerd zou hebben aan dezelfde taak. Dit gaat er van uit je in die gewonnen tijd niet de computer gebruikt, en dat gegeneerde content ook daadwerkelijk gebruikt word en een niet-gegeneerde uitkomst had.
+Grote tech bedrijven maakte masaal stappen om zich in te zetten voor het milieu, maar helaas was dit niets anders dan schijn. Zo had Google in 2020 een doel om tot net-zero uitstoot te komen tegen 2030. Helaas is dit doel opzij gezet met de reden dat hun services, waaronder AI, erg veel energie kosten. Sinds zij dit doel gezet hadden is hun energieverbruik en uitstoot exponentieel toegenomen. Google is hier niet alleen in; namen zoals Elon Musk, Jeff Bezos, en Bill Gates hadden zich allemaal uitgesproken voor actie tegen klimaatverandering maar sinds de shift naar AI zijn deze visies omgedraaid. De snelle bouw van datacenters draaid op inefficiënte fossielbrandstoffen word aangemoedigd in de zoektocht naar intelligentie.
 
 <footer markdown="1">
 
@@ -139,6 +139,7 @@ Lees verder:
 - [Data Centers and Water Consumption](https://www.eesi.org/articles/view/data-centers-and-water-consumption)
 - ['I can't drink the water' - life next to a US data centre](https://www.bbc.com/news/articles/cy8gy7lv448o)
 - [Google kapt illegaal 250.000 bomen, Finnen vragen strengere regels datacenters](https://nos.nl/artikel/2636454-google-kapt-illegaal-250-000-bomen-finnen-vragen-strengere-regels-datacenters)
+- [Google’s Carbon Emissions Fall, But AI Makes Its Net-Zero “Moonshoot” Goal Harder Than Ever](https://carboncredits.com/google-ai-emissions-net-zero-environmental-report-2026/)
 
 </footer>
 
