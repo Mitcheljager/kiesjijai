@@ -169,7 +169,7 @@ AI gebruik is niet gelimiteerd tot wapens en surveillance, het word ook gebruikt
 
 Ook Nederlandse Defensie systemen zijn afhankelijk van het Maven AI-systemen van het Amerikaanse Palantir. Medewerkers van Palantir hebben zo ook toegang tot staatsgeheime en gevoelige intelligentie uit Nederland. Tegen 2028 wil Defensie af van deze systemen om het met een Europees alternatief te vervangen.
 
-Het is moeilijk te bevatten, maar in veel gevallen zijn de model die je gebruikt voor het schrijven van een e-mail en het genereren van een leuke afbeelding dezelfde models die gebruikt worden voor militaire wapens. Uiteraard met afwijkende veiligheidsregels en training. Gebruik van AI voor persoonlijke doeleindes draagt direct bij aan het ontwikkelen van models die gebruikt worden om een raket een gebouw in te sturen.
+Het is moeilijk te bevatten, maar in veel gevallen zijn de model die je gebruikt voor het schrijven van een e-mail en het genereren van een leuke afbeelding dezelfde models die gebruikt worden voor militaire wapens. Uiteraard met afwijkende veiligheidsregels en training. Gebruik van AI voor persoonlijke doeleindes draagt direct bij aan het ontwikkelen van models die gebruikt worden om een raket een gebouw in te sturen. Dit kan bijvoorbeeld worden gezien in de "constitution" van Claude (Anthropic), waar het noemt (vertaald vanuit Engels): "Claude zal niet deelnemen of assisteren in het moorden of ontnemen van macht van grote fracties van de mensheid of het menselijke soort als geheel" en "Claude zal niet deelnemen of assisteren in het grijpen van onrechtige vormen van extremele maatschappelijke, militaire of economische controle". Het noem "grote fracties" en "onrechtige vormen", maar kleine fracties en rechtige vormen zijn duidelijk binnen de lijnen.
 
 <footer markdown="1">
 
@@ -194,6 +194,7 @@ Lees verder:
 - [Ukraine documents first civilian deaths caused by an experimental Russian AI-controlled drone, NYT reports](https://theins.press/en/news/296403)
 - [AI targeting by Russian drones puts Ukrainians in greater peril, experts warn](https://en.philenews.com/international/ai-targeting-by-russian-drones-puts-ukrainians-in-greater-peril-experts-warn/)
 - [Exclusive: US military had close call after using AI for false intelligence report, sources say](https://edition.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship)
+- [Claude’s constitution](https://www.anthropic.com/constitution)
 
 </footer>
 
