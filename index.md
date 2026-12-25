@@ -20,7 +20,7 @@ title: "Informatie omtrent de gevolgen van AI"
 - Wist je dat <mark>Ai</mark> gebruikt word <u>tegen privacy</u>?
 - Wist je dat <mark>Ai</mark> gebruikt word <u>voor fascisme</u>?
 
-AI lijkt maar iets magisch, een nieuwe technologie die uit het niets opgedoken is en zich ineens overal in verwerkt. Tijdens het schrijven van een e-mail, in zoek resultaten, posters op straat, reclames op TV, je ziet het inmiddels overal. Hoe werkt het, wat betekend het, wat zijn nou eigenlijk de gevolgen, maakt het wat uit, en wat kunnen we er aan doen? Dat zijn een aantal van de vragen die we gaan proberen te verduidelijken met deze pagina.
+AI lijkt maar iets magisch, een technologie die uit het niets opgedoken lijkt te zijn en zich ineens overal in verwerkt. Tijdens het schrijven van een e-mail, in zoek resultaten, posters op straat, reclames op TV, je ziet het inmiddels overal. Hoe werkt het, wat betekend het, wat zijn nou eigenlijk de gevolgen, maakt het wat uit, en wat kunnen we er aan doen? Dat zijn een aantal van de vragen die we gaan proberen te verduidelijken met deze pagina.
 
 Alleen naar de negatieven aspecten van AI kijken is oneerlijk. AI heeft zonder twijfel positieve kanten die met de juiste aanpak een groot verschil kunnen maken. Daarom zullen we ook door deze punten lopen en kijken hoe een toekomst met verantwoorde AI modellen en regulaties er uit zou kunnen zien.
 
