@@ -214,6 +214,10 @@ Lees verder:
 
 ## Wraak- en kinderporno
 
+> **In het kort**
+>
+> Doormiddel van AI-genereerde beelden word is het verspreiden van wraak- en kinderporno enorm toegenomen. AI word gebruikt om nep naakt beelden te genereren van beroemde mensen, collega's, familieleden, vrienden, en klasgenoten. Kinderporno beelden worden vaak goed gepraat als "slachtofferloze daad" omdat de beelden nep zijn. Dit is helaas niet waar omdat er in veel gevallen echte mensen in voorkomen, ook zorgt dit excuus voor de normalisatie. Organisaties die meldingen verwerken worden overspoelt door de enorme toename.
+
 Voordat AI bestond in de vorm hoe wij het nu kennen was er al een opkomst van zogenaamde "deepfakes". Dit zijn afbeeldingen of video's waar in een persoon is vervangen door iemand anders. Dit soort technologie werd al snel misbruikt voor verschillende doeleindes, zoals het vervangen van personen in pornografisch materiaal met andere echte mensen. Dit ging een niveau verder met zogenaamde "nudify" apps, waarmee echte foto's bewerkt kunnen worden om ze digitaal uit te kleden. AI neemt dit nog een sprong verder door volledig nieuwe afbeeldingen te genereren zonder dat hier echte mensen in voor hoeven te komen.
 
 De hoeveelheid, het gemak, en de snelheid van het produceren van dit soort materiaal is exponentieel toegenomen, met serieuze gevolgen. Dit word gebruikt voor chantage, wraak, seksuele bevrediging, of om iemand belachelijk te maken. Denk hierbij bijvoorbeeld aan het delen van nep foto's van een ex, het verwerken van bekende mensen in pornografisch materiaal, of iemand chanteren met het delen van naakt foto's. Met deepfakes was dit in veel gevallen nog terug te traceren naar de originele foto, maar AI kan volledig uniek materiaal genereren. Dit is niet gelimiteerd aan foto's, ook kan het volledige video's of live cam beelden maken. De schaamte ontremd dit soort materiaal kan erg traumatiserend zijn voor de betrokkenen, en het zoeken van hulp is niet makkelijk.
