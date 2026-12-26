@@ -149,11 +149,11 @@ Lees verder:
 
 <section markdown="1">
 
+## Oorlog en defensie
+
 > **In het kort**
 >
 > AI-aangestuurde systemen worden gebruikt in huidige en toekomstige oorlogen en conflicten om op zowel grote als kleine schaal enorme schade aan te richten, maar daarbij ontelbare doden. Betrouwbaarheid van informatie uit deze systemen is schokkend laag wat leid tot veel onschuldige doden. De capaciteit van AI geeft toegang tot acties die voorheen onmogelijk waren. Afhankelijkheid van Amerikaanse bedrijven in Defensie-systemen in niet alleen Nederland, maar over heel de wereld, kan tot grote problemen leiden.
-
-## Oorlog en defensie
 
 Op 28 februari 2026 lanceerde Amerika een aanval op Iran met meerdere raketten onder de codenaam "Operation Epic Fury" (Operatie Epische Woede, in het Nederlands). De eerst golf aan aanvallen bestond uit negen raketten. Twee van deze raketten raakte bewust en doelgericht een school voor kleine kinderen. Hierbij kwamen 156 mensen om, waaronder 120 kinderen, 26 docenten, 7 ouders, een buschauffeur, en een apothekersassistent. Naar verwachting zijn er nog drie extra kinderen omgekomen, maar van hun lichamen is niets terug gevonden, wel is hun kleding gevonden. Dit was niet de enige doelwit, Operation Epic Fury bestond uit meer dan 7.000 doelwitten. De intelligentie voor deze aanval liep op een systeem genaamd "Maven". Dit is een surveillance systeem eerst ontwikkeld door Google onder een militair contract, maar was na protest overgenomen in 2018 door Palantir Technologies. AI (Claude, toentertijd) en machine learning word in het systeem gebruikt om analyse te maken van satelliet afbeeldingen en grote hoeveelheden data op mogelijke doelwitten. De school was als één van deze doelwitten aangegeven. Uit analyse bleek dat hoewel de school inderdaad een militair complex geweest was tijdens de oorlog tussen Iran en Iraq, welke eindigde in 1988. Het Maven systeem is afgegaan op oude data. Uiteraard is dit uiteindelijk een menselijke fout, de data had geüpdatet moeten worden, en de aanval was waarschijnlijk goedgekeurd door een persoon. Exact hoe veel AI hier een hand heeft in gehad zullen we nooit weten, maar dit markeert een verandering in hoe oorlog gevoerd word en wie er mogelijk aansprakelijk gehouden word.
 
